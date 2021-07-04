@@ -18,3 +18,15 @@ In this class, we shall learn the following:-
 
 ## How To Upload Image.
 
+![inspirational quote](https://github.com/nehanshi0203/markdown68/blob/main/download.jpg)
+
+## How to Add a Link?
+
+[ECT](https://ect.co.in/?gclid=CjwKCAjwuIWHBhBDEiwACXQYsUTB9jmXYJI1u420LHqxHVjeKA2Hni9rBZgS7FOtYSovywEQJ_ARMxoCrgwQAvD_BwE)
+
+# Contact Us
+For more info:
+
+[Click here to send an Email to Nehanshi](mailto:budingwritings99@gmail.com)
+
+# THANKYOU!!
