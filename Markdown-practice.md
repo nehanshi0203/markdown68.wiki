@@ -5,7 +5,7 @@
 
 [How To Upload Image.](#How-To-Upload-Image.)
 
-[How to Add a Link?](#How-to-Add-a-Link?)
+[How to Add a Link](#How-to-Add-a-Link?)
 
 [Contact Us](#Contact-Us)
 
