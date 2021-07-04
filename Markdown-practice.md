@@ -1,11 +1,11 @@
 # Table Of Contents
-[Markdown Syntax Practice for Batch 68.](#Markdown-Syntax-Practice-for-Batch-68.)
+[Markdown Syntax Practice for Batch 68.](#Markdown-Syntax-Practice-for-Batch-68)
 
-[How to create a Table in Markdown:-](#How-to-create-a-Table-in-Markdown:-)
+[How to create a Table in Markdown:-](#How-to-create-a-Table-in-Markdown)
 
-[How To Upload Image.](#How-To-Upload-Image.)
+[How To Upload Image.](#How-To-Upload-Image)
 
-[How to Add a Link?](#How-to-Add-a-Link?)
+[How to Add a Link?](#How-to-Add-a-Link)
 
 [Contact Us](#Contact-Us)
 
